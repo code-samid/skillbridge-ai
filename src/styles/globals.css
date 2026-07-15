@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Color tokens as RGB triplets (so Tailwind's <alpha-value> opacity
+  modifiers work, e.g. bg-danger-bg/10). Values are the exact hex
+  codes specified in the design brief, converted to "R G B".
+*/
+:root {
+  --color-paper: 250 249 246;       /* #FAF9F6 */
+  --color-card: 255 255 255;        /* #FFFFFF */
+
+  --color-brand: 59 40 204;         /* #3B28CC */
+  --color-brand-hover: 47 32 176;   /* slightly darker indigo for hover */
+
+  --color-teal: 13 148 136;         /* #0D9488 */
+
+  --color-cta: 255 107 0;           /* #FF6B00 */
+  --color-cta-hover: 224 92 0;      /* darker orange for hover */
+
+  --color-danger: 136 19 55;        /* dark crimson text on rose bg */
+  --color-danger-bg: 244 63 94;     /* #F43F5E, used at 10-15% opacity */
+  --color-success: 4 120 87;        /* emerald text */
+  --color-success-bg: 16 185 129;   /* emerald bg */
+  --color-warning: 146 64 14;       /* amber text */
+  --color-warning-bg: 245 158 11;   /* amber bg */
+  --color-info: 12 74 110;          /* sky text */
+  --color-info-bg: 14 165 233;      /* sky bg */
+
+  --color-text-primary: 30 41 59;   /* #1E293B */
+  --color-text-secondary: 71 85 105;/* #475569 */
+  --color-text-muted: 100 116 139;  /* #64748B */
+
+  --color-border: 226 232 240;      /* #E2E8F0 */
+  --color-input: 203 213 225;       /* #CBD5E1 */
+  --color-hover-bg: 248 250 252;    /* #F8FAFC */
+}
+
+.dark {
+  --color-paper: 11 15 25;          /* #0B0F19 */
+  --color-card: 30 41 59;           /* #1E293B */
+
+  --color-brand: 59 40 204;         /* #3B28CC (same, glows more on dark) */
+  --color-brand-hover: 82 63 226;
+
+  --color-teal: 13 148 136;         /* #0D9488 with glow via box-shadow util */
+
+  --color-cta: 255 107 0;
+  --color-cta-hover: 255 138 51;
+
+  --color-danger: 251 113 133;
+  --color-danger-bg: 244 63 94;
+  --color-success: 52 211 153;
+  --color-success-bg: 16 185 129;
+  --color-warning: 251 191 36;
+  --color-warning-bg: 245 158 11;
+  --color-info: 56 189 248;
+  --color-info-bg: 14 165 233;
+
+  --color-text-primary: 226 232 240;   /* #E2E8F0 */
+  --color-text-secondary: 148 163 184; /* #94A3B8 */
+  --color-text-muted: 100 116 139;     /* #64748B */
+
+  --color-border: 51 65 85;            /* #334155 */
+  --color-input: 51 65 85;             /* #334155 */
+  --color-hover-bg: 39 52 73;           /* #273449 */
+}
+
+body {
+  background-color: rgb(var(--color-paper));
+  color: rgb(var(--color-text-primary));
+}
+
+/* Visible keyboard focus ring, respected across all interactive elements */
+:focus-visible {
+  outline: 2px solid rgb(var(--color-brand));
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
