@@ -4,7 +4,7 @@
 
 A full-stack SaaS marketplace where small and medium businesses post projects and hire AI-matched, verified freelance developers, designers, marketers, and other digital professionals — built as a single Next.js 14 monolith (frontend, API, and database access all in one repository, per the assignment's architecture constraint).
 
-Live demo: _add your deployed Vercel URL here_
+Live demo: https://skillbridge-ai-one.vercel.app
 Repository: `github.com/code-samid/skillbridge-ai`
 
 ---
